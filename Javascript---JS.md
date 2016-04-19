@@ -1,5 +1,3 @@
-### Javascript - JS
-
 ## Ferramentas
 
 Editor de JS [Sublime Text](http://www.sublimetext.com/)
